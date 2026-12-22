@@ -13,7 +13,9 @@ const sortedPostsList = rawPosts.map((post) => ({
 		category: post.data.category ?? undefined,
 	},
 }));
-const tags = [...new Set(sortedPostsList.flatMap((post) => post.data.tags ?? []))];
+const tags = [
+	...new Set(sortedPostsList.flatMap((post) => post.data.tags ?? [])),
+];
 const categories = [
 	...new Set(
 		sortedPostsList
